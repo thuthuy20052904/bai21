@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>K3 - Chẵn lẻ</title>
+</head>
+<body>
+    <h2>Bài K3: Kiểm tra chẵn lẻ</h2>
+    <input type="number" id="num">
+    <button onclick="kiemTra()">Kiểm tra</button>
+    <p id="kq"></p>
+
+    <script>
+        function kiemTra() {
+            let n = document.getElementById("num").value;
+            document.getElementById("kq").innerText =
+                (n % 2 === 0) ? "Số chẵn" : "Số lẻ";
+        }
+    </script>
+</body>
+</html>

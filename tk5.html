@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TK5 - Đồng hồ</title>
+</head>
+<body>
+    <h2>Bài TK5: Đồng hồ hiện tại</h2>
+    <p id="clock"></p>
+
+    <script>
+        setInterval(() => {
+            const now = new Date();
+            document.getElementById("clock").innerText =
+                now.toLocaleTimeString();
+        }, 1000);
+    </script>
+</body>
+</html>

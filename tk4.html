@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>TK4 - Đổi màu nền</title>
+</head>
+<body>
+    <h2>Bài TK4: Đổi màu nền</h2>
+    <button onclick="doiMau()">Đổi màu</button>
+
+    <script>
+        function doiMau() {
+            const mau = ["red", "blue", "green", "yellow", "pink"];
+            document.body.style.background =
+                mau[Math.floor(Math.random() * mau.length)];
+        }
+    </script>
+</body>
+</html>
+

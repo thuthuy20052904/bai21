@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>K7 - Máy tính</title>
+</head>
+<body>
+    <h2>Bài K7: Máy tính</h2>
+    <input id="a">
+    <input id="b">
+    <button onclick="cong()">Cộng</button>
+    <p id="rs"></p>
+
+    <script>
+        function cong() {
+            let a = Number(document.getElementById("a").value);
+            let b = Number(document.getElementById("b").value);
+            document.getElementById("rs").innerText = a + b;
+        }
+    </script>
+</body>
+</html>
